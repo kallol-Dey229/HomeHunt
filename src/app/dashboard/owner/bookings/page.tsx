@@ -5,7 +5,7 @@ import { getOwnerBookings } from "@/lib/api/bookings";
 import BookingStatusBadge from "@/components/dashboard/BookingStatusBadge";
 import BookingActionButtons from "@/components/dashboard/BookingActionButtons";
 import { getUserSession } from "@/lib/core/session";
-//
+
 export default async function OwnerBookingsPage() {
   const user = await getUserSession();
   if (!user) redirect("/sign-in");
